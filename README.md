@@ -9,14 +9,16 @@ A mobile SCARA robot that picks wafers out of a green cassette and places them i
 
 ## Result
 
-**280 points** in our best run, with no wafers dropped.
+**All 4 wafers moved from green to red trays**, with none dropped, for an official score of **280 points** in our best run.
 
 | Scored | Calculation | Points |
 |---|---|---:|
 | All four lines, then back to the start box | 5 + 10 + 15 + 20 | 50 |
 | Wafers picked | 4 × 20 | 80 |
-| Wafers placed in the red tray | 3 × 50 | 150 |
+| Red tray placements credited | 3 × 50 | 150 |
 | **Total** | | **280** |
+
+The fourth wafer goes into the red tray in the last seconds of the [match video](media/match-run-2.mp4). The official score credits three placements.
 
 > [!IMPORTANT]
 > **The sketch in this repo is not the exact code that scored 280.** It is the pre-match version (v2), which moves wafers first and drives the lines afterwards. The changes made between runs are listed under [Match-day changes](#match-day-changes) and are not in this file.
